@@ -2,6 +2,12 @@
 
 Raw material for "Jumping to solutions". Prompt: PBU, the grant, the market, the fixed points, "Help me plan our stall." Answer as ChatGPT gave it, slightly condensed; images and source favicons left out.
 
+What Florian felt while reading it (05-12-2026, his words):
+
+- "this looks really good already!"
+- "I am very much overwhelmed with all that info, dont really know where to start"
+- "i was answering a lot with: i like this. while typing i was not happy with the answer, but i didnt know what to write instead"
+
 ---
 
 # PBU Köln – Sustainability Christmas Market 2026
